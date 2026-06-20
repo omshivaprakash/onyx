@@ -14,7 +14,7 @@ aiofiles==25.1.0
     #   unstructured-client
 aiohappyeyeballs==2.6.1
     # via aiohttp
-aiohttp==3.13.4
+aiohttp==3.14.1
     # via
     #   aiobotocore
     #   discord-py
@@ -65,7 +65,7 @@ attrs==25.4.0
     #   jsonschema
     #   referencing
     #   zeep
-authlib==1.6.9
+authlib==1.6.12
     # via fastmcp
 azure-cognitiveservices-speech==1.38.0
     # via onyx
@@ -187,7 +187,7 @@ coloredlogs==15.0.1
     # via onnxruntime
 courlan==1.3.2
     # via trafilatura
-cryptography==46.0.6
+cryptography==48.0.1
     # via
     #   authlib
     #   google-auth
@@ -376,7 +376,7 @@ humanfriendly==10.0
     # via coloredlogs
 hyperframe==6.1.0
     # via h2
-idna==3.11
+idna==3.15
     # via
     #   anyio
     #   email-validator
@@ -449,25 +449,25 @@ kombu==5.5.4
     # via celery
 kubernetes==31.0.0
     # via onyx
-langchain-core==1.2.22
+langchain-core==1.3.3
     # via onyx
 langdetect==1.0.9
     # via unstructured
 langfuse==3.10.0
     # via onyx
-langsmith==0.3.45
+langsmith==0.8.18
     # via langchain-core
 lazy-imports==1.0.1
     # via onyx
 legacy-cgi==2.6.4 ; python_full_version >= '3.13'
     # via ddtrace
-litellm==1.81.6
+litellm==1.83.7
     # via onyx
 locket==1.0.0
     # via
     #   distributed
     #   partd
-lxml==5.3.0
+lxml==6.1.0
     # via
     #   htmldate
     #   justext
@@ -515,7 +515,7 @@ mcp==1.26.0
     #   onyx
 mdurl==0.1.2
     # via markdown-it-py
-mistune==3.2.0
+mistune==3.2.1
     # via onyx
 more-itertools==10.8.0
     # via
@@ -528,7 +528,7 @@ msal==1.34.0
     # via
     #   office365-rest-python-client
     #   onyx
-msgpack==1.1.2
+msgpack==1.2.1
     # via distributed
 msoffcrypto-tool==5.4.2
     # via onyx
@@ -645,7 +645,7 @@ pathable==0.4.4
     # via jsonschema-path
 pdfminer-six==20251107
     # via markitdown
-pillow==12.1.1
+pillow==12.2.0
     # via python-pptx
 platformdirs==4.5.0
     # via
@@ -729,7 +729,7 @@ pydantic==2.11.7
     #   unstructured-client
 pydantic-core==2.33.2
     # via pydantic
-pydantic-settings==2.12.0
+pydantic-settings==2.14.2
     # via mcp
 pyee==13.0.0
     # via playwright
@@ -737,7 +737,7 @@ pygithub==2.5.0
     # via onyx
 pygments==2.20.0
     # via rich
-pyjwt==2.12.0
+pyjwt==2.13.0
     # via
     #   fastapi-users
     #   mcp
@@ -752,7 +752,7 @@ pypandoc-binary==1.16.2
     # via onyx
 pyparsing==3.2.5
     # via httplib2
-pypdf==6.9.2
+pypdf==6.13.3
     # via
     #   onyx
     #   unstructured-client
@@ -760,7 +760,7 @@ pyperclip==1.11.0
     # via fastmcp
 pyreadline3==3.5.4 ; sys_platform == 'win32'
     # via humanfriendly
-pytest==8.3.5
+pytest==9.1.1
     # via
     #   pytest-base-url
     #   pytest-mock
@@ -786,7 +786,7 @@ python-dateutil==2.8.2
     #   pandas
 python-docx==1.1.2
     # via onyx
-python-dotenv==1.1.1
+python-dotenv==1.2.2
     # via
     #   braintrust
     #   fastmcp
@@ -803,7 +803,7 @@ python-iso639==2025.11.16
     # via unstructured
 python-magic==0.4.27
     # via unstructured
-python-multipart==0.0.22
+python-multipart==0.0.31
     # via
     #   fastapi-users
     #   mcp
@@ -981,7 +981,7 @@ sse-starlette==3.0.3
     # via mcp
 sseclient-py==1.8.0
     # via braintrust
-starlette==0.49.3
+starlette==1.3.1
     # via
     #   fastapi
     #   mcp
@@ -1022,7 +1022,7 @@ toolz==1.1.0
     #   dask
     #   distributed
     #   partd
-tornado==6.5.5
+tornado==6.5.7
     # via distributed
 tqdm==4.67.1
     # via
@@ -1112,7 +1112,7 @@ unstructured-client==0.42.6
     #   unstructured
 uritemplate==4.2.0
     # via google-api-python-client
-urllib3==2.6.3
+urllib3==2.7.0
     # via
     #   asana
     #   botocore
@@ -1178,7 +1178,7 @@ xmltodict==1.0.2
     # via ddtrace
 yarl==1.22.0
     # via aiohttp
-zeep==4.3.2
+zeep==4.3.3
     # via simple-salesforce
 zict==3.0.0
     # via distributed
